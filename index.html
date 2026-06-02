@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>대전 지역 알림 지도</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="panel">
+<h1>📍 대전 지역 알림 시스템</h1>
+
+<select id="region">
+<option value="">지역 선택</option>
+<option value="동구">동구</option>
+<option value="서구">서구</option>
+<option value="유성구">유성구</option>
+<option value="대덕구">대덕구</option>
+<option value="중구">중구</option>
+</select>
+
+<button onclick="startAlarm()">알림 시작</button>
+
+<div id="result"></div>
+<div id="timer"></div>
+</div>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
